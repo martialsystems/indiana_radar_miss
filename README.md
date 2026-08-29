@@ -9,7 +9,7 @@ Same stations and summers as `ac36f0f`. Do not chase 0.009 in RMSE. GaugeCorr st
 Parent: https://github.com/martialsystems/indiana_cocorahs_mrms  
 Write-up: https://gist.github.com/martialsystems/a1b032d2f353c56f3f91caeb09748978  
 Amount gist: https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c  
-Lanes (maps / White River Q / precip): https://github.com/martialsystems
+Research index: https://github.com/martialsystems/.github/blob/main/RESEARCH.md
 
 Holdout wet n=4898 (176 stations). 12Z 24h vs 7am local; volunteer QC. Northwest sector on these summers is lake-shore geography, not winter lake-effect snow.
 
