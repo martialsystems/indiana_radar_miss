@@ -1,0 +1,210 @@
+{
+  "stage": "0",
+  "fixture": true,
+  "question": "When does RadarOnly miss CoCoRaHS daily rain at held-out Indiana stations?",
+  "product": "RadarOnly_QPE_24H",
+  "source": "fixture",
+  "n_obs": 11280,
+  "n_stations": 48,
+  "n_train": 3312,
+  "n_holdout": 1716,
+  "n_holdout_wet": 1004,
+  "n_train_stations": 36,
+  "n_holdout_stations": 12,
+  "units": "miss rate",
+  "prevalence": {
+    "union": 0.6822709163346613,
+    "amount": 0.5418326693227091,
+    "csi": 0.5667330677290837
+  },
+  "classifier": {
+    "prevalence": {
+      "brier": 0.23238234316867104,
+      "n": 1004,
+      "auc": 0.5,
+      "name": "prevalence"
+    },
+    "logit": {
+      "brier": 0.08486998641200792,
+      "n": 1004,
+      "auc": 0.9152598219801844,
+      "name": "Logit"
+    },
+    "hgb": {
+      "brier": 0.08472082021526445,
+      "n": 1004,
+      "auc": 0.9208521154154178,
+      "name": "HGB"
+    }
+  },
+  "strata": {
+    "obs_before_7": {
+      "n": 143,
+      "rate": 0.993006993006993
+    },
+    "obs_7_or_later": {
+      "n": 861,
+      "rate": 0.6306620209059234
+    },
+    "central": {
+      "n": 195,
+      "rate": 0.8051282051282052
+    },
+    "eastern": {
+      "n": 809,
+      "rate": 0.6526576019777504
+    },
+    "lake_sector": {
+      "n": 143,
+      "rate": 0.993006993006993
+    },
+    "not_lake": {
+      "n": 861,
+      "rate": 0.6306620209059234
+    },
+    "far_radar": {
+      "n": 429,
+      "rate": 1.0
+    },
+    "near_radar": {
+      "n": 575,
+      "rate": 0.44521739130434784
+    },
+    "convective": {
+      "n": 497,
+      "rate": 0.6941649899396378
+    },
+    "stratiform": {
+      "n": 507,
+      "rate": 0.6706114398422091
+    }
+  },
+  "august_2026_in_train": false,
+  "random_split": false,
+  "station_leak": false,
+  "gauge_as_feature": false,
+  "amount_as_feature": false,
+  "p_sfha_feature": false,
+  "p_sfha_label": false,
+  "figures": [
+    "miss_map.png",
+    "miss_factors.png"
+  ],
+  "station_miss": [
+    {
+      "station_id": "IN-FX-01",
+      "lat": 38.02,
+      "lon": -87.85,
+      "n": 52,
+      "miss_rate": 0.28846153846153844,
+      "amount_rate": 0.0,
+      "csi_rate": 0.28846153846153844
+    },
+    {
+      "station_id": "IN-FX-06",
+      "lat": 38.02,
+      "lon": -85.83571428571429,
+      "n": 58,
+      "miss_rate": 0.29310344827586204,
+      "amount_rate": 0.0,
+      "csi_rate": 0.29310344827586204
+    },
+    {
+      "station_id": "IN-FX-10",
+      "lat": 38.718,
+      "lon": -87.44714285714285,
+      "n": 55,
+      "miss_rate": 0.2,
+      "amount_rate": 0.0,
+      "csi_rate": 0.2
+    },
+    {
+      "station_id": "IN-FX-15",
+      "lat": 38.718,
+      "lon": -85.43285714285715,
+      "n": 143,
+      "miss_rate": 1.0,
+      "amount_rate": 0.9440559440559441,
+      "csi_rate": 0.8181818181818182
+    },
+    {
+      "station_id": "IN-FX-19",
+      "lat": 39.416000000000004,
+      "lon": -87.0442857142857,
+      "n": 51,
+      "miss_rate": 0.2549019607843137,
+      "amount_rate": 0.0,
+      "csi_rate": 0.2549019607843137
+    },
+    {
+      "station_id": "IN-FX-20",
+      "lat": 39.416000000000004,
+      "lon": -86.64142857142856,
+      "n": 62,
+      "miss_rate": 0.3225806451612903,
+      "amount_rate": 0.0,
+      "csi_rate": 0.3225806451612903
+    },
+    {
+      "station_id": "IN-FX-24",
+      "lat": 39.416000000000004,
+      "lon": -85.03,
+      "n": 143,
+      "miss_rate": 1.0,
+      "amount_rate": 0.9230769230769231,
+      "csi_rate": 0.7902097902097902
+    },
+    {
+      "station_id": "IN-FX-29",
+      "lat": 40.114,
+      "lon": -86.23857142857143,
+      "n": 56,
+      "miss_rate": 0.17857142857142858,
+      "amount_rate": 0.0,
+      "csi_rate": 0.17857142857142858
+    },
+    {
+      "station_id": "IN-FX-33",
+      "lat": 40.812,
+      "lon": -87.85,
+      "n": 143,
+      "miss_rate": 1.0,
+      "amount_rate": 0.951048951048951,
+      "csi_rate": 0.8251748251748252
+    },
+    {
+      "station_id": "IN-FX-38",
+      "lat": 40.812,
+      "lon": -85.83571428571429,
+      "n": 51,
+      "miss_rate": 0.3137254901960784,
+      "amount_rate": 0.0,
+      "csi_rate": 0.3137254901960784
+    },
+    {
+      "station_id": "IN-FX-42",
+      "lat": 41.51,
+      "lon": -87.44714285714285,
+      "n": 143,
+      "miss_rate": 0.993006993006993,
+      "amount_rate": 0.986013986013986,
+      "csi_rate": 0.7482517482517482
+    },
+    {
+      "station_id": "IN-FX-47",
+      "lat": 41.51,
+      "lon": -85.43285714285715,
+      "n": 47,
+      "miss_rate": 0.2553191489361702,
+      "amount_rate": 0.0,
+      "csi_rate": 0.2553191489361702
+    }
+  ],
+  "feature_names": [
+    "obs_hour",
+    "is_central",
+    "range_km",
+    "lake_sector",
+    "convective"
+  ]
+}
