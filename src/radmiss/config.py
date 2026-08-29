@@ -108,9 +108,17 @@ INDIANA_RING = (
 )
 BIAS_MAP_PAD_DEG = 0.18
 LIVE_MISS_SUBTITLE = (
-    "Held-out station miss rate, not water. 12Z 24h vs 7am local; volunteer QC."
+    "Held-out wet-day miss rate, not water. JJA. 12Z 24h vs 7am local; volunteer QC."
+)
+LIVE_FACTORS_SUBTITLE = (
+    "Lake 0.375 vs 0.379 and Central vs Eastern are nulls. "
+    "Range 0.403 vs 0.370 is small. "
+    "Winter/7am hypotheses on JJA rain, not a mechanism."
 )
 FIXTURE_MISS_SUBTITLE = (
     "Fixture planted lake and far-range misses. Does not rescue live skill."
+)
+FIXTURE_FACTORS_SUBTITLE = (
+    "Fixture: dashed line is planted miss rate. Does not rescue live skill."
 )
 HUC8_REFUSED = "05120201"

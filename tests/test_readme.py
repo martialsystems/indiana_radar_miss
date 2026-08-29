@@ -23,6 +23,8 @@ def test_readme_opens_with_the_question() -> None:
     assert "—" not in text
     assert "What it is not" not in text
     assert "miss_map.png" in text
+    assert "not a mechanism" in text
+    assert "0.375 vs 0.379" in text
     assert "GaugeCorr is independent" not in text
     import json
 

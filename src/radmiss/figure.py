@@ -11,8 +11,10 @@ import numpy as np
 from radmiss.claims import require_clean
 from radmiss.config import (
     BIAS_MAP_PAD_DEG,
+    FIXTURE_FACTORS_SUBTITLE,
     FIXTURE_MISS_SUBTITLE,
     INDIANA_RING,
+    LIVE_FACTORS_SUBTITLE,
     LIVE_MISS_SUBTITLE,
     MAX_FIGURES,
     QUESTION,
@@ -132,20 +134,21 @@ def write_strata(dest: Path, *, fit: dict[str, Any], title: str, subtitle: str) 
 
 
 def write_two(log_dir: Path, *, fit: dict[str, Any], live: bool = False) -> list[Path]:
-    sub = LIVE_MISS_SUBTITLE if live else FIXTURE_MISS_SUBTITLE
+    map_sub = LIVE_MISS_SUBTITLE if live else FIXTURE_MISS_SUBTITLE
+    fac_sub = LIVE_FACTORS_SUBTITLE if live else FIXTURE_FACTORS_SUBTITLE
     require_clean(QUESTION, source="question")
     paths = [
         write_miss_map(
             log_dir / "miss_map.png",
             fit=fit,
             title="Held-out station miss rate",
-            subtitle=sub,
+            subtitle=map_sub,
         ),
         write_strata(
             log_dir / "miss_factors.png",
             fit=fit,
             title="Where misses sit (held-out)",
-            subtitle="Dashed line is miss rate among wet days. Not an inches model.",
+            subtitle=fac_sub,
         ),
     ]
     _cap(len(paths))

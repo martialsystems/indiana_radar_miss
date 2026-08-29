@@ -2,13 +2,15 @@
 
 Public GitHub. MIT. Question: When does RadarOnly miss CoCoRaHS daily rain at held-out Indiana stations?
 
-Live wet-day miss union 0.378. CSI 0.177. Amount 0.223. Named summer factors barely move it. HGB vs prevalence is weak. Parent amount tree `indiana_cocorahs_mrms` science `ac36f0f` is frozen. Do not re-fit inches. Do not chase 0.009 in RMSE. GaugeCorr stays out. Do not restamp rain-stage.
+Live: wet-day miss 0.38 across slices. Lake 0.375 vs 0.379 null. Central vs Eastern null. Range 0.403 vs 0.370 is small; do not chase it. HGB Brier 0.226 vs 0.235, AUC 0.59: cannot predict the miss. Winter/7am hypotheses tested on JJA rain. Figure 2 is that null, not a mechanism.
 
-Same stations, same summers, same spatial block split. Miss map is miss rate, not water. Features exclude gage and 24H amount.
+Parent `indiana_cocorahs_mrms` science `ac36f0f` is frozen. Do not re-fit inches. GaugeCorr stays out. Do not restamp rain-stage.
+
+Same stations, same summers, same spatial block split. Miss map is miss rate, not a new QPE. Features exclude gage and 24H amount.
 
 `missforge/` is the GraphForge pin.
 
-Lanes: https://github.com/martialsystems
+Research index: https://github.com/martialsystems/.github/blob/main/RESEARCH.md
 
 ## Verify
 
