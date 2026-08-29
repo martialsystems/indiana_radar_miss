@@ -6,4 +6,4 @@
 4. Two figures. Live fig 2 caption: winter/7am hypotheses on JJA rain.
 5. GaugeCorr stays out. Rain-stage stays frozen. Parent `ac36f0f` stays frozen.
 6. Push public `martialsystems/indiana_radar_miss`. Precip gist, one line.
-7. Research index: https://github.com/martialsystems/.github/blob/main/RESEARCH.md
+7. Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
