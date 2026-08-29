@@ -17,6 +17,7 @@ def test_readme_opens_with_the_question() -> None:
     assert "held-out" in text
     assert "ac36f0f" in text
     assert "indiana_cocorahs_mrms" in text
+    assert "a1b032d2f353c56f3f91caeb09748978" in text
     assert "github.com/martialsystems" in text
     assert scan_text(text) == []
     assert "—" not in text

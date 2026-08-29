@@ -7,6 +7,7 @@ On wet days, about 38% of the time. CSI disagreement at 0.10 in is 18%. Amount e
 Same stations and summers as `ac36f0f`. Do not chase 0.009 in RMSE. GaugeCorr stays out. Rain-stage stays frozen.
 
 Parent: https://github.com/martialsystems/indiana_cocorahs_mrms  
+Write-up: https://gist.github.com/martialsystems/a1b032d2f353c56f3f91caeb09748978  
 Amount gist: https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c  
 Lanes (maps / White River Q / precip): https://github.com/martialsystems
 
