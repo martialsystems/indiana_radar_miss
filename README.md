@@ -9,8 +9,7 @@ RadarOnly is close on inches (parent `ac36f0f`). When it is wrong in JJA, it is 
 GaugeCorr stays out. Rain-stage stays frozen.
 
 Parent: https://github.com/martialsystems/indiana_cocorahs_mrms  
-Write-up: https://gist.github.com/martialsystems/a1b032d2f353c56f3f91caeb09748978  
-Amount gist: https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c  
+Write-up: https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c  
 Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3
 
 Holdout wet n=4898 (176 stations). 12Z 24h vs 7am local; volunteer QC.
