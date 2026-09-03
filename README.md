@@ -8,9 +8,7 @@ RadarOnly is close on inches (parent `ac36f0f`). When it is wrong in JJA, it is 
 
 GaugeCorr stays out. Rain-stage stays frozen.
 
-Parent: [![indiana_cocorahs_mrms](https://img.shields.io/badge/indiana__cocorahs__mrms-2e7d32?style=for-the-badge)](https://github.com/martialsystems/indiana_cocorahs_mrms)
-[![Precip writeup](https://img.shields.io/badge/Precip_writeup-2e7d32?style=for-the-badge)](https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c)
-[![Open the research console](https://img.shields.io/badge/Open_the_research_console-2e7d32?style=for-the-badge)](https://martialsystems.github.io/indiana_wx_pages/)
+[![Radar vs rain gauges](https://img.shields.io/badge/Radar_vs_rain_gauges-2e7d32?style=for-the-badge)](https://github.com/martialsystems/indiana_cocorahs_mrms) [![Precip writeup](https://img.shields.io/badge/Precip_writeup-2e7d32?style=for-the-badge)](https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c) [![Open the research console](https://img.shields.io/badge/Open_the_research_console-2e7d32?style=for-the-badge)](https://martialsystems.github.io/indiana_wx_pages/)
 
 Holdout wet n=4898 (176 stations). 12Z 24h vs 7am local; volunteer QC.
 
