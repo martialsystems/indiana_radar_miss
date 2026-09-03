@@ -8,7 +8,7 @@ RadarOnly is close on inches (parent `ac36f0f`). When it is wrong in JJA, it is 
 
 GaugeCorr stays out. Rain-stage stays frozen.
 
-[![Radar vs rain gauges](https://img.shields.io/badge/Radar_vs_rain_gauges-2e7d32?style=for-the-badge)](https://github.com/martialsystems/indiana_cocorahs_mrms) [![Precip writeup](https://img.shields.io/badge/Precip_writeup-2e7d32?style=for-the-badge)](https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c) [![Open the research console](https://img.shields.io/badge/Open_the_research_console-2e7d32?style=for-the-badge)](https://martialsystems.github.io/indiana_wx_pages/)
+[Radar vs rain gauges](https://github.com/martialsystems/indiana_cocorahs_mrms) [Precip writeup](https://gist.github.com/martialsystems/b5f900aad37487bb8c0206a321c1ed5c)
 
 Holdout wet n=4898 (176 stations). 12Z 24h vs 7am local; volunteer QC.
 
@@ -62,3 +62,5 @@ Do not use stock `/usr/bin/python3 -m pytest`. HTTP 404 or empty CoCoRaHS stops 
 | [CHECKLIST.md](CHECKLIST.md) | Operator list |
 | `src/radmiss/` | Pair, labels, spatial split, rates, miss map |
 | `missforge/` | GraphForge pin |
+
+Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3

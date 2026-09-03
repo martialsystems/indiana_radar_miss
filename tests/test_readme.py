@@ -22,14 +22,10 @@ def test_readme_opens_with_the_question() -> None:
     assert "Radar vs rain gauges" in text
     assert "indiana__cocorahs__mrms" not in text
     assert "Parent: [![" not in text
-    assert any(
-        "[![Radar vs rain gauges]" in line
-        and "[![Precip writeup]" in line
-        and "[![Open the research console]" in line
-        for line in text.splitlines()
-    )
-    assert "Open_the_research_console-2e7d32" in text
-    assert "martialsystems.github.io/indiana_wx_pages" in text
+    assert "Open_the_research_console" not in text
+    assert "Research index: https://gist.github.com/martialsystems/66b896b0a4a0b8cba2b478aef64312f3" in text
+    assert "Open_the_research_console" not in text
+    assert "66b896b0a4a0b8cba2b478aef64312f3" in text
     assert ".github/blob/main/RESEARCH.md" not in text
     assert scan_text(text) == []
     assert "—" not in text
