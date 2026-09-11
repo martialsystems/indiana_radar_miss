@@ -18,7 +18,7 @@ Figure 1. Held-out wet-day miss rate, not water. JJA. 12Z 24h vs 7am local; volu
 
 ![Figure 2. Where misses sit](logs/in_live/miss_factors.png)
 
-Figure 2. Lake 0.375 vs 0.379 and Central vs Eastern are nulls. Range 0.403 vs 0.370 is small. Winter/7am hypotheses on JJA rain, not a mechanism.
+Figure 2. Paired miss rates. Lake 0.375 vs 0.379 and Central vs Eastern are nulls. Range 0.403 vs 0.370 is small. Winter/7am hypotheses on JJA rain, not a mechanism.
 
 ## Live rates (held-out wet days)
 
