@@ -1,6 +1,6 @@
 # Agent notes: indiana_radar_miss
 
-Public GitHub. MIT. Question: When does RadarOnly miss CoCoRaHS daily rain at held-out Indiana stations?
+Public GitHub. MITNC-1.0. Question: When does RadarOnly miss CoCoRaHS daily rain at held-out Indiana stations?
 
 Live: wet-day miss 0.38 across slices. Lake 0.375 vs 0.379 null. Central vs Eastern null. Range 0.403 vs 0.370 is small; do not chase it. HGB Brier 0.226 vs 0.235, AUC 0.59: cannot predict the miss. Winter/7am hypotheses tested on JJA rain. Figure 2 is that null, not a mechanism.
 
